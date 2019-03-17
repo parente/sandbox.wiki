@@ -6,5 +6,6 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Git SHA / Docker Tag|Links|
 |-|-|-|
+|`2019-03-17T02:40:23Z`|`jupyter/sandbox:adfa82f9f513`|[Git diff](https://github.com/jupyter/docker-stacks/commit/adfa82f9f513e7c7b4032ddec4a8d951c7bf823f)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/adfa82f9f513e7c7b4032ddec4a8d951c7bf823f/sandbox/Dockerfile)<br />[Build manifest](./sandbox-adfa82f9f513)|
 |`2019-03-17T02:31:57Z`|jupyter/sandbox:f92f968bc566|[Git diff](https://github.com/jupyter/docker-stacks/commit/f92f968bc566af61a8771f26a1db42db98664733)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/f92f968bc566af61a8771f26a1db42db98664733/sandbox/Dockerfile)<br />[Build manifest](./sandbox-f92f968bc566)|
 |`2019-03-17T02:23:11Z`|fd9479f86c2d|[Git diff](https://github.com/jupyter/docker-stacks/commit/fd9479f86c2d2ca8cf3622148f09b602c924e278)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/fd9479f86c2d2ca8cf3622148f09b602c924e278/sandbox/Dockerfile)<br />[Build manifest](./sandbox-fd9479f86c2d)|
