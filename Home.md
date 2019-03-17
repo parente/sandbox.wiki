@@ -1,4 +1,4 @@
-Proving ground for testing the automated build manifest generation an indexing on jupyter/docker-stacks.
+Proving ground for testing the automated build manifest generation and indexing on jupyter/docker-stacks.
 
 ### Build History
 
