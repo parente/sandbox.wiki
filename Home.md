@@ -6,6 +6,7 @@ The remainder of this page is an auto-generated index of Docker image build date
 
 |Date|Git SHA / Docker Tag|Links|
 |-|-|-|
+|`2021-01-02T04:37:14Z`|`jupyter/sandbox:83bf0209c3cc`|[Git diff](https://github.com/jupyter/docker-stacks/commit/83bf0209c3cc4c6ec42c18e7463d285bcaeb91dc)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/83bf0209c3cc4c6ec42c18e7463d285bcaeb91dc/sandbox/Dockerfile)<br />[Build manifest](./sandbox-83bf0209c3cc)|
 |`2021-01-02T04:34:33Z`|`jupyter/sandbox:e6017d5e9303`|[Git diff](https://github.com/jupyter/docker-stacks/commit/e6017d5e930353fa9c541836203e59ec6b396ce8)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/e6017d5e930353fa9c541836203e59ec6b396ce8/sandbox/Dockerfile)<br />[Build manifest](./sandbox-e6017d5e9303)|
 |`2021-01-02T04:31:55Z`|`jupyter/sandbox:75c6f22a18b3`|[Git diff](https://github.com/jupyter/docker-stacks/commit/75c6f22a18b3dd3d875f4a9ad4151eba1ebdbb65)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/75c6f22a18b3dd3d875f4a9ad4151eba1ebdbb65/sandbox/Dockerfile)<br />[Build manifest](./sandbox-75c6f22a18b3)|
 |`2021-01-02T04:28:58Z`|`jupyter/sandbox:1b217fdded58`|[Git diff](https://github.com/jupyter/docker-stacks/commit/1b217fdded588da294d6283f133ee9a3478cac08)<br />[Dockerfile](https://github.com/jupyter/docker-stacks/blob/1b217fdded588da294d6283f133ee9a3478cac08/sandbox/Dockerfile)<br />[Build manifest](./sandbox-1b217fdded58)|
